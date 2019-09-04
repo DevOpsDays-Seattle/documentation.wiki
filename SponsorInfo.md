@@ -39,4 +39,12 @@ Sponsor Pricing
 
 Generally speaking, determining sponsor pricing is a function of (how much money do we need) / (how many sponsors we can fit). For 2020, it's highly likely that 2019 pricing will be sufficient. That pricing was $7,000 for gold sponsorship, $4,000 for silver, and $1,000 for bronze.
 
+Create Prospectus
+---
 
+Many (if not most) potential sponsors will ask for a prospectus. It is not sufficient to direct them to the URL for the website, as they want to review this with their team. The sponsor coordinators will need to create a compelling prospectus which can be downloaded from the website or sent via email. It's very important that this document be capable of standing on it's own and selling our event to people who have never heard of devopsdays. 
+
+Website Updates
+---
+
+When sponsors pay they will expect to see their logo appear on the website ASAP. 
