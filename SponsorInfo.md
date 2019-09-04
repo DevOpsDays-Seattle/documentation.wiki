@@ -1,0 +1,1 @@
+The phrase "we couldn't do it without our sponsors" isn't just lip service. It's absolutely true.
