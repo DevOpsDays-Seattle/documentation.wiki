@@ -6,4 +6,9 @@ Some of the areas handled by the sponsor management team
 * Update sponsor page on website with levels and information
 * Add sponsor logos to website as they pay
 * Communication with sponsors
+    * Initial Requests
+    * Logistics
+
+Sponsor Pricing
+  
 
